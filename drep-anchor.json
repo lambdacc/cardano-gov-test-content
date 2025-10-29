@@ -1,0 +1,16 @@
+{
+  "name": "Cardano Test DRep",
+  "description": "This is a dummy decentralized representative profile used for testing DRep registration transactions on preprod or testnet environments.",
+  "ticker": "TDRP",
+  "homepage": "https://example.com/drep",
+  "contact": {
+    "email": "contact@example.com",
+    "x": "https://x.com/example"
+  },
+  "goals": [
+    "Encourage participation in decentralized governance",
+    "Test registration and anchor validation flows",
+    "Demonstrate Bloxbean transaction building"
+  ],
+  "version": 1
+}
